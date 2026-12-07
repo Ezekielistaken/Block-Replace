@@ -1,22 +1,14 @@
 # Block Replace (Fabric 1.21.1)
 
-## Build
-1. Generate a Fabric template at https://fabricmc.net/develop/template (Minecraft 1.21.1, package `com.blockreplace`, mod id `blockreplace`).
-2. Delete the template's example source files, then copy this folder's `src/` over the template's `src/`.
-3. `./gradlew build` -> jar is in `build/libs/` -> put it in your `mods` folder with Fabric API.
+## In game
+Press RIGHT SHIFT (rebind in Controls > "Block Replace") to open the menu:
+type your TikTok username, press Connect to TikTok. The menu shows connection status,
+how many chat messages arrived, and the last one. Needs Node.js (LTS) installed once from nodejs.org.
+The first Connect downloads the TikTok library (about a minute).
 
-## Run with TikTok
-1. Install Node 18+ once. In `tiktok-bridge/`: `npm install`
-2. Load your single player world.
-3. Go LIVE on TikTok, then: `node bridge.js yourtiktokname`
-
-## Test without being live (in-game commands)
-/blockreplace chat Bob diamond
-/blockreplace chat Amy water
-/blockreplace now            (skip the 10s wait)
-/blockreplace gift rose | hand heart | galaxy
+## Test commands
+/blockreplace chat Bob slime block | /blockreplace now | /blockreplace gift rose|hand heart|galaxy
 /blockreplace pause | resume
 
 ## Add new gifts
-Open GiftHandlers.java and add one line in the static block:
-    reg("finger heart", (p, count, user) -> { ... });
+GiftHandlers.java: reg("finger heart", (p, count, user) -> { ... });

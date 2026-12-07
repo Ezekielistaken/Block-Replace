@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "blockreplace",
+  "version": "1.0.0",
+  "name": "Block Replace",
+  "description": "TikTok LIVE chat picks a block every 10 seconds and your chunk becomes that block. Gifts trigger events.",
+  "authors": ["You"],
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.blockreplace.BlockReplaceMod"],
+    "client": ["com.blockreplace.client.BlockReplaceClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
