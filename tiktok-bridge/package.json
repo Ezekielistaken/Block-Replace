@@ -1,0 +1,6 @@
+{
+  "name": "blockreplace-tiktok-bridge",
+  "version": "1.0.0",
+  "main": "bridge.js",
+  "dependencies": { "tiktok-live-connector": "^2.0.0" }
+}
